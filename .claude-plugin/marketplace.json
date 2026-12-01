@@ -27,6 +27,10 @@
     {
       "name": "storage-analyzer",
       "source": "./skills/storage-analyzer"
+    },
+    {
+      "name": "sketch-to-ui",
+      "source": "./skills/sketch-to-ui"
     }
   ]
 }
