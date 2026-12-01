@@ -1,0 +1,59 @@
+{
+ "说明": "示例，值是 ant-design-vue 4.2.6 不做任何覆盖时的默认主题，公开的通用值。换成目标项目自己的，来历不明的值不要写进来。antd 项目优先用 scripts/antd-theme.mjs 生成，比手写准。说明这个键脚本不读。",
+ "project": "example",
+ "sources": [
+  "ant-design-vue@4.2.6 默认主题"
+ ],
+ "colors": {
+  "colorPrimary": "#1677ff",
+  "colorLink": "#1677ff",
+  "colorSuccess": "#52c41a",
+  "colorWarning": "#faad14",
+  "colorError": "#ff4d4f",
+  "colorInfo": "#1677ff",
+  "colorText": "rgba(0, 0, 0, 0.88)",
+  "colorTextSecondary": "rgba(0, 0, 0, 0.65)",
+  "colorTextTertiary": "rgba(0, 0, 0, 0.45)",
+  "colorTextQuaternary": "rgba(0, 0, 0, 0.25)",
+  "colorTextPlaceholder": "rgba(0, 0, 0, 0.25)",
+  "colorBorder": "#d9d9d9",
+  "colorBorderSecondary": "#f0f0f0",
+  "colorBgContainer": "#ffffff",
+  "colorBgElevated": "#ffffff",
+  "colorBgLayout": "#f5f5f5",
+  "colorFill": "rgba(0, 0, 0, 0.15)",
+  "colorFillSecondary": "rgba(0, 0, 0, 0.06)",
+  "colorFillTertiary": "rgba(0, 0, 0, 0.04)",
+  "colorFillQuaternary": "rgba(0, 0, 0, 0.02)",
+  "colorPrimaryHover": "#4096ff",
+  "colorPrimaryActive": "#0958d9",
+  "colorPrimaryBg": "#e6f4ff",
+  "colorWhite": "#fff"
+ },
+ "fontSizes": {
+  "fontSize": 14,
+  "fontSizeLG": 16,
+  "fontSizeSM": 12,
+  "fontSizeXL": 20
+ },
+ "lineHeights": {
+  "lineHeight": 1.5714285714285714,
+  "lineHeightLG": 1.5
+ },
+ "radii": {
+  "borderRadius": 6,
+  "borderRadiusSM": 4,
+  "borderRadiusXS": 2,
+  "borderRadiusLG": 8
+ },
+ "lineWidths": {
+  "lineWidth": 1,
+  "lineWidthBold": 2
+ },
+ "controlHeights": {
+  "controlHeight": 32,
+  "controlHeightSM": 24,
+  "controlHeightLG": 40
+ },
+ "componentOverrides": {}
+}
